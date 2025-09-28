@@ -1,0 +1,226 @@
+/* global */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/background.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; 
+    height: 100hv;
+}
+
+a{
+    text-decoration: none;
+}
+
+li{
+    list-style: none;
+}
+
+/* navigation bar */
+.navbar{
+    width: 100%;
+    padding: 30px 0px;
+}
+
+.nav-container{
+    width: 80%;
+    margin: auto;
+}
+
+.nav-container h2{
+    font-weight: 700;
+    font-size: 50px;
+    font-family: cursive;
+    margin-right: 15px;
+    cursor: pointer;
+    color: #6C1DC1;
+    -webkit-text-stroke: 0.3px #1DA1F2;
+}
+
+.navbar .nav-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.nav{
+    justify-self: flex-end;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav a{
+    margin-right: 60px;
+    font-weight: 10;
+    font-size: 20px;
+    color: #1DA1F2;
+    -webkit-text-stroke: 0.3px #6C1DC1;
+}
+
+.nav a:hover{
+    background:#D6C2E9;
+    color: #6C1DC1;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 3px dotted #6C1DC1; 
+}
+
+.nav .cart{
+    margin-left: 50px;
+    padding: 10px 35px;
+    border: 3px dotted #6C1DC1;
+    border-radius: 20px;
+}
+
+/* dropdown */
+.dropdown{
+    display: inline-block;
+    margin-left: 50px;
+    padding: 10px 35px;
+    border: 3px dotted #6C1DC1;
+    border-radius: 20px;
+    margin-right: 60px;
+    font-weight: 10;
+    font-size: 20px;
+    color: #1DA1F2;
+    -webkit-text-stroke: 0.3px #6C1DC1;
+}
+
+.dropdown a{
+    display: block;
+    color:#ffff;
+    font-weight: 10;
+    text-decoration: none;
+    margin-top: 15px;
+    margin-left: 50px;
+    margin-bottom: 15px;
+}
+
+.dropdown .products{
+    display: none;
+    position: absolute;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/background.png');
+    min-width: 100px;
+    min-height: 200px;
+    margin-right: 60px;
+    margin-top: 25px;
+    box-shadow: 3px 3px 5px #6C1DC1;
+    border-top: 3px dotted #1DA1F2;
+    border-left: 3px dotted #1DA1F2;
+}
+
+.dropdown:hover .products{
+    display: block;
+}  
+
+.dropdown a:hover{
+    background:#D6C2E9;
+    color: #6C1DC1;
+    border: 3px #6C1DC1; 
+}
+
+/* hero section */
+.main{
+    width: 100%;
+}
+
+.main-container{
+    width: 85%;
+    margin: 50px auto;
+}
+
+.main .main-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.main-container div{
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+.main-container div h2{
+    color:#6C1DC1;
+    font-size: 23px;
+    font-family: cursive;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    text-decoration:underline #1DA1F2; 
+}
+
+.main-container h1{
+    font-size: 30px;
+    margin: 15px 0px;
+    color:#6C1DC1;
+}
+
+.main-container p{
+    font-size: 15px;
+    margin: 15px 0px;
+    color: #ffff;
+}
+
+.features h2{
+    font-size: 23px;
+    font-family: cursive;
+    color: #1DA1F2;
+}
+
+.features li{
+    margin-left: 20px;
+    color: #ffff
+}
+
+.main-container a{
+    background-color: #1DA1F2;
+    padding: 10px 20px;
+    margin-top: 10px;
+    display: inline-block;
+    font-size: 15px;
+    color:#ffff;
+    border-radius: 15px;
+    border: 3px dotted #6C1DC1;
+    transition: 0.5s ease-in-out;
+}
+
+.main-container a:hover{
+    background:#D6C2E9;
+    color: #6C1DC1;
+}
+
+.main-container img{
+    width: 90%;
+    height: 90%;
+    margin-left: 30px;
+    transition: fadeUp 0.5s ease-in-out;
+    animation: fadeUp 0.8s ease;
+    border: 3px #1DA1F2 dotted;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity: 0.1;
+        transform: translateY(-70px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
