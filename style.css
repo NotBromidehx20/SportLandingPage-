@@ -11,7 +11,8 @@ body{
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat; 
-    height: 100hv;
+    height: 100vh;
+    overflow-y: hidden;
 }
 
 a{
@@ -56,7 +57,7 @@ li{
 }
 
 .nav a{
-    margin-right: 60px;
+    margin-right: 10px;
     font-weight: 10;
     font-size: 20px;
     color: #1DA1F2;
@@ -72,7 +73,7 @@ li{
 }
 
 .nav .cart{
-    margin-left: 50px;
+    margin-left: 5px;
     padding: 10px 35px;
     border: 3px dotted #6C1DC1;
     border-radius: 20px;
@@ -224,3 +225,168 @@ li{
     }
 }
 
+/* responsive media queries */
+
+/* Tablets and smaller screens (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .main-container {
+        width: 90%;
+    }
+    
+    .main-container h1 {
+        font-size: 25px;
+    }
+    
+    .main-container div h2 {
+        font-size: 20px;
+    }
+    
+    .main-container p {
+        font-size: 14px;
+    }
+    
+    .nav-container h2 {
+        font-size: 35px;
+    }
+    
+    .nav a {
+        font-size: 16px;
+        margin-right: 5px;
+    }
+}
+
+/* Mobile devices (max-width: 768px) */
+@media (max-width: 768px) {
+    body {
+        overflow-y: auto;
+    }
+    
+    .navbar {
+        padding: 15px 0px;
+    }
+    
+    .nav-container {
+        width: 90%;
+    }
+    
+    /* Hide navbar elements except h2 */
+    .nav-container h2 {
+        font-size: 28px;
+        margin: 0;
+    }
+    
+    .nav {
+        display: none;
+    }
+    
+    /* Main section */
+    .main .main-container {
+        grid-template-columns: 1fr;
+        width: 95%;
+    }
+    
+    .main-container div h2 {
+        font-size: 18px;
+        margin-top: 20px;
+    }
+    
+    .main-container h1 {
+        font-size: 22px;
+    }
+    
+    .main-container p {
+        font-size: 13px;
+    }
+    
+    .features h2 {
+        font-size: 18px;
+    }
+    
+    .features li {
+        font-size: 13px;
+    }
+    
+    .main-container a {
+        font-size: 13px;
+        padding: 8px 15px;
+    }
+    
+    .main-container img {
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+        margin-top: 20px;
+    }
+}
+
+/* Small mobile devices (max-width: 480px) */
+@media (max-width: 480px) {
+    body {
+        height: auto;
+    }
+    
+    .navbar {
+        padding: 10px 0px;
+    }
+    
+    .nav-container {
+        width: 95%;
+        grid-template-columns: 1fr;
+    }
+    
+    .nav-container h2 {
+        font-size: 22px;
+        text-align: center;
+        margin: 0;
+    }
+    
+    .main {
+        width: 100%;
+    }
+    
+    .main-container {
+        width: 95%;
+        margin: 20px auto;
+    }
+    
+    .main .main-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .main-container div h2 {
+        font-size: 16px;
+        margin-top: 15px;
+    }
+    
+    .main-container h1 {
+        font-size: 18px;
+        margin: 10px 0px;
+    }
+    
+    .main-container p {
+        font-size: 12px;
+        margin: 10px 0px;
+    }
+    
+    .features h2 {
+        font-size: 16px;
+    }
+    
+    .features li {
+        font-size: 12px;
+        margin-left: 15px;
+    }
+    
+    .main-container a {
+        font-size: 12px;
+        padding: 8px 12px;
+        margin-top: 8px;
+    }
+    
+    .main-container img {
+        width: 100%;
+        height: auto;
+        margin-top: 15px;
+    }
+}
+>>>>>>> 3420ec6 (Initial commit)
